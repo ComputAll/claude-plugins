@@ -1,0 +1,15 @@
+{
+  "name": "computall",
+  "description": "ComputAll's plugins for Claude Code",
+  "owner": {
+    "name": "ComputAll LLC",
+    "url": "https://computall.us"
+  },
+  "plugins": [
+    {
+      "name": "core-portal",
+      "source": "./plugins/core-portal",
+      "description": "Work with your ComputAll records from Claude: jobs, notes, people, boards and email drafts."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "core-portal",
+  "displayName": "ComputAll",
+  "version": "1.0.0",
+  "description": "Connects Claude to your ComputAll account and teaches it how ComputAll fits together: jobs, notes, people, boards and email drafts. You sign in with your own ComputAll login; Claude can only do what you can.",
+  "author": {
+    "name": "ComputAll LLC",
+    "url": "https://computall.us"
+  },
+  "homepage": "https://app.computall.us/help/connect-claude",
+  "repository": "https://github.com/ComputAll/claude-plugins",
+  "license": "MIT",
+  "keywords": ["computall", "crm", "jobs", "mcp"],
+  "network": {
+    "hosts": ["app.computall.us"]
+  }
+}
